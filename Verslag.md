@@ -8,4 +8,5 @@ Uiteindelijk zijn we over gestapt op Tinkercad (https://www.tinkercad.com). Tink
 **Hoe werkt de code?**
 
 De code werkt als volgt: de stoplichten volgen een rotatie. Eerst gaan bijvoorbeeld alle rode leds aan. na een periode van 3 seconden dat alle 4 de rode leds aan zijn geweest gaat er bijvoorbeeld links boven een een groene led aan om een echt stoplicht te simuleren. Dit werkt allemaal met command's. 
-![](file:///Users/gebruiker/Desktop/Schermafbeelding%202019-03-01%20om%2010.35.45.png)
+
+Zo kan een command bijvoorbeeld zijn "delay(3000)" wat betekend dat de 4 rode ledjes 3 seconden aan moeten blijven.
